@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+
+ <g class="layer">
+  <title>Layer 1</title>
+  <circle cx="24" cy="24" fill="#db697e" id="svg_1" r="24"/>
+  <path d="m11.51,16.85c-4.68,4.68 -4.68,12.28 0,16.97l20.49,20.48l20.49,-20.48c4.68,-4.69 4.68,-12.29 0,-16.97c-4.69,-4.69 -12.29,-4.69 -16.98,0l-3.51,3.51l-3.51,-3.51c-4.69,-4.69 -12.29,-4.69 -16.98,0z" id="svg_2" stroke="#dc143c" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2" transform="matrix(1, 0, 0, 1, 0, 0)"/>
+ </g>
+</svg>
